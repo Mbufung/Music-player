@@ -1,0 +1,32 @@
+body {
+    font-family: 'segoe UI', sans-serif;
+    background-color: #04151843;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.player {
+    background-color: #250a0a;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: centernn;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+#progress {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+    cursor: pointer;
+}
